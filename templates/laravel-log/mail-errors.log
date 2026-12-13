@@ -1,0 +1,5 @@
+[{{ago:5d}}] production.ERROR: Expected response code "235" but got code "535", with message "535 5.7.8 Authentication failed". {"exception":"[object] (Symfony\\Component\\Mailer\\Exception\\TransportException(code: 535): Expected response code \"235\" but got code \"535\" at /var/www/{{app}}/vendor/symfony/mailer/Transport/Smtp/SmtpTransport.php:342)"}
+[{{ago:5d}}] production.DEBUG: Mailer config {"dsn":"smtp://{{mail_user}}:{{mail_password}}@{{mail_host}}:587?encryption=tls"}
+[{{ago:4d}}] production.INFO: Mail password rotated, new credentials active {"username":"{{mail_user}}"}
+[{{ago:2d}}] production.ERROR: Stripe\Exception\AuthenticationException: Invalid API Key provided: {{stripe_sk}}
+[{{ago:6h}}] production.INFO: Daily report sent {"to":"ops@{{domain}}","via":"{{mail_host}}"}

@@ -1,0 +1,19 @@
+<!DOCTYPE HTML>
+<html lang="en" dir="ltr">
+<head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow"><title>phpMyAdmin</title>
+<style>body{font-family:sans-serif;background:#fff;color:#444;font-size:.9em}.container{max-width:560px;margin:40px auto}h1{text-align:center;font-weight:300}.card{border:1px solid #ccc;border-radius:4px;margin:12px 0}.card-header{background:#eee;padding:8px 12px;font-weight:bold}.card-body{padding:12px}.row{display:flex;margin:6px 0}.row label{width:40%}.row input,.row select{flex:1;padding:4px}.card-footer{background:#eee;padding:8px 12px;text-align:right}.alert-danger{color:#721c24;background:#f8d7da;border:1px solid #f5c6cb;padding:10px;border-radius:4px}</style>
+</head>
+<body id="loginform">
+<div class="container">
+<h1>Welcome to phpMyAdmin</h1>
+{{login_error}}
+<div class="card"><div class="card-header">Language</div><div class="card-body"><select name="lang"><option value="en" selected>English</option><option value="de">Deutsch - German</option></select></div></div>
+<form method="post" id="login_form" action="index.php?route=/" name="login_form" autocomplete="off">
+<div class="card"><div class="card-header">Log in</div><div class="card-body">
+<div class="row"><label for="input_username">Username:</label><input type="text" name="pma_username" id="input_username" autocomplete="username"></div>
+<div class="row"><label for="input_password">Password:</label><input type="password" name="pma_password" id="input_password" autocomplete="current-password"></div>
+<input type="hidden" name="server" value="1"><input type="hidden" name="route" value="/"><input type="hidden" name="token" value="{{hex:32}}">
+</div><div class="card-footer"><input type="submit" value="Log in" id="input_go"></div></div>
+</form>
+</div>
+</body></html>

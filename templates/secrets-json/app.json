@@ -1,0 +1,26 @@
+{
+  "database": {
+    "host": "{{db_host}}",
+    "port": 3306,
+    "name": "{{db_name}}",
+    "user": "{{db_user}}",
+    "password": "{{db_password}}"
+  },
+  "smtp": {
+    "host": "{{mail_host}}",
+    "port": 587,
+    "secure": false,
+    "user": "{{mail_user}}",
+    "pass": "{{mail_password}}"
+  },
+  "aws": {
+    "accessKeyId": "{{aws_access_key}}",
+    "secretAccessKey": "{{aws_secret_key}}",
+    "region": "eu-central-1"
+  },
+  "stripe": {
+    "publishableKey": "{{stripe_pk}}",
+    "secretKey": "{{stripe_sk}}"
+  },
+  "jwtSecret": "{{jwt_secret}}"
+}

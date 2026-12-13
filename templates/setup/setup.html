@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Setup Configuration File</title>
+<style>body{font-family:sans-serif;background:#f0f0f1;color:#3c434a}main{max-width:620px;margin:60px auto;background:#fff;padding:24px 36px;border:1px solid #dcdcde}label{display:block;margin-top:14px;font-weight:600}input{width:100%;padding:6px;margin-top:4px}button{margin-top:20px;padding:8px 16px}</style>
+</head>
+<body><main>
+<h1>Database connection</h1>
+<p>Below you should enter your database connection details. If you are not sure about these, contact your host.</p>
+<form method="post" action="setup-config.php?step=2">
+<label>Database Name<input name="dbname" value="{{db_name}}"></label>
+<label>Username<input name="uname" value="{{db_user}}"></label>
+<label>Password<input name="pwd" type="password" value=""></label>
+<label>Database Host<input name="dbhost" value="localhost"></label>
+<label>Table Prefix<input name="prefix" value="wp_"></label>
+<button type="submit">Submit</button>
+</form>
+</main></body></html>

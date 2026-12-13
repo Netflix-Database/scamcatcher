@@ -1,0 +1,10 @@
+{
+    "name": "{{app}} shared hosting",
+    "host": "ftp.{{domain}}",
+    "protocol": "ftp",
+    "port": 21,
+    "username": "{{app}}_ftp",
+    "password": "{{deploy_password}}",
+    "remotePath": "/public_html",
+    "uploadOnSave": false
+}

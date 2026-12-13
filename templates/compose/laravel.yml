@@ -1,0 +1,41 @@
+services:
+  app:
+    image: ghcr.io/{{app}}/web:latest
+    restart: unless-stopped
+    ports:
+      - "8080:80"
+    environment:
+      APP_ENV: production
+      APP_KEY: {{app_key}}
+      DB_HOST: db
+      DB_DATABASE: {{db_name}}
+      DB_USERNAME: {{db_user}}
+      DB_PASSWORD: {{db_password}}
+      REDIS_PASSWORD: {{redis_password}}
+      MAIL_HOST: {{mail_host}}
+      MAIL_PORT: 587
+      MAIL_USERNAME: {{mail_user}}
+      MAIL_PASSWORD: {{mail_password}}
+      AWS_ACCESS_KEY_ID: {{aws_access_key}}
+      AWS_SECRET_ACCESS_KEY: {{aws_secret_key}}
+    depends_on:
+      - db
+      - redis
+
+  db:
+    image: mysql:8.0
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: {{db_root_password}}
+      MYSQL_DATABASE: {{db_name}}
+      MYSQL_USER: {{db_user}}
+      MYSQL_PASSWORD: {{db_password}}
+    volumes:
+      - db:/var/lib/mysql
+
+  redis:
+    image: redis:7-alpine
+    command: redis-server --requirepass {{redis_password}}
+
+volumes:
+  db:

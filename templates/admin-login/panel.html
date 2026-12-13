@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>{{app}} &middot; Administration</title>
+<style>body{margin:0;font-family:system-ui,sans-serif;background:#1d2733;color:#222;display:flex;min-height:100vh;align-items:center;justify-content:center}form{background:#fff;padding:32px;border-radius:6px;width:300px}h1{font-size:18px;margin:0 0 20px}label{display:block;font-size:13px;margin-top:12px}input[type=text],input[type=password]{width:100%;padding:8px;margin-top:4px;box-sizing:border-box;border:1px solid #bbb;border-radius:4px}button{margin-top:20px;width:100%;padding:9px;background:#2a6fdb;color:#fff;border:0;border-radius:4px}.err{background:#fde8e8;color:#a61b1b;padding:8px;border-radius:4px;font-size:13px;margin-bottom:8px}small{display:block;margin-top:16px;color:#888}</style>
+</head>
+<body>
+<form method="post" autocomplete="off">
+<h1>{{domain}} administration</h1>
+{{login_error}}
+<label>Username<input type="text" name="username" autofocus></label>
+<label>Password<input type="password" name="password"></label>
+<input type="hidden" name="csrf" value="{{hex:40}}">
+<button type="submit">Sign in</button>
+<small>v3.8.2</small>
+</form>
+</body></html>

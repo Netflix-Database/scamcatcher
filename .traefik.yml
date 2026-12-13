@@ -1,0 +1,8 @@
+displayName: Scam Catcher
+type: middleware
+import: github.com/Netflix-Database/scamcatcher
+summary: Serves fake .env, backups, keys and configs to scanners and reports each hit to the Netdb event stream.
+
+testData:
+  eventUrl: https://events.netdb.at/topics/netdb.security/events
+  topicKey: change-me

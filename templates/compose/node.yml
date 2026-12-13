@@ -1,0 +1,23 @@
+version: "3.8"
+services:
+  api:
+    build: .
+    restart: always
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - DATABASE_URL=postgres://{{db_user}}:{{db_password}}@postgres:5432/{{db_name}}
+      - JWT_SECRET={{jwt_secret}}
+      - SMTP_URL=smtp://{{mail_user}}:{{mail_password}}@{{mail_host}}:587
+      - STRIPE_SECRET_KEY={{stripe_sk}}
+  postgres:
+    image: postgres:16
+    environment:
+      - POSTGRES_USER={{db_user}}
+      - POSTGRES_PASSWORD={{db_password}}
+      - POSTGRES_DB={{db_name}}
+    volumes:
+      - pg:/var/lib/postgresql/data
+volumes:
+  pg:

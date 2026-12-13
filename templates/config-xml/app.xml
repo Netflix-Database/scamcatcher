@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+  <app>
+    <name>{{app}}</name>
+    <env>production</env>
+    <secret>{{jwt_secret}}</secret>
+  </app>
+  <database>
+    <driver>mysql</driver>
+    <host>{{db_host}}</host>
+    <port>3306</port>
+    <name>{{db_name}}</name>
+    <username>{{db_user}}</username>
+    <password>{{db_password}}</password>
+  </database>
+  <mail>
+    <transport>smtp</transport>
+    <host>{{mail_host}}</host>
+    <port>587</port>
+    <encryption>tls</encryption>
+    <username>{{mail_user}}</username>
+    <password>{{mail_password}}</password>
+  </mail>
+  <storage>
+    <s3 key="{{aws_access_key}}" secret="{{aws_secret_key}}" region="eu-central-1" bucket="{{app}}-uploads"/>
+  </storage>
+</config>

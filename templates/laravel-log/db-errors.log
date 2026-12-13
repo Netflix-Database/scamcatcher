@@ -1,0 +1,10 @@
+[{{ago:36h}}] production.INFO: Queue worker started {"queue":"default"}
+[{{ago:35h}}] production.ERROR: SQLSTATE[HY000] [1045] Access denied for user '{{db_user}}'@'{{internal_ip}}' (using password: YES) (Connection: mysql, SQL: select * from `sessions` where `id` = {{alnum:40}} limit 1) {"exception":"[object] (Illuminate\\Database\\QueryException(code: 1045): SQLSTATE[HY000] [1045] Access denied for user '{{db_user}}'@'{{internal_ip}}' at /var/www/{{app}}/vendor/laravel/framework/src/Illuminate/Database/Connection.php:825)
+[stacktrace]
+#0 /var/www/{{app}}/vendor/laravel/framework/src/Illuminate/Database/Connectors/MySqlConnector.php(24): PDO->__construct('mysql:host={{db_host}};port=3306;dbname={{db_name}}', '{{db_user}}', '{{db_password}}', Array)
+#1 /var/www/{{app}}/vendor/laravel/framework/src/Illuminate/Database/Connectors/ConnectionFactory.php(185): Illuminate\Database\Connectors\MySqlConnector->connect(Array)
+#2 {main}
+"}
+[{{ago:30h}}] production.ERROR: Connection could not be established with host "{{mail_host}}:587": stream_socket_client(): Unable to connect to {{mail_host}}:587 (Connection timed out) {"config":{"transport":"smtp","host":"{{mail_host}}","port":587,"encryption":"tls","username":"{{mail_user}}","password":"{{mail_password}}"}}
+[{{ago:20h}}] production.WARNING: S3 upload retried {"bucket":"{{app}}-uploads","key":"{{aws_access_key}}"}
+[{{ago:3h}}] production.INFO: Scheduled command finished {"command":"backup:run","file":"/backup.tar.gz"}

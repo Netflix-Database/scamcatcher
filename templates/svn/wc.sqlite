@@ -1,0 +1,15 @@
+CREATE TABLE REPOSITORY (id INTEGER PRIMARY KEY AUTOINCREMENT, root TEXT UNIQUE NOT NULL, uuid TEXT NOT NULL)
+https://deploy:{{deploy_password}}@svn.{{domain}}/repos/{{app}}
+{{uuid}}
+trunk/.env
+$sha1${{hex:20}}
+trunk/config/database.php
+$sha1${{hex:20}}
+trunk/config/mail.php
+$sha1${{hex:20}}
+trunk/routes/web.php
+$sha1${{hex:20}}
+trunk/backup.sql
+$sha1${{hex:20}}
+trunk/storage/keys/oauth-private.key
+$sha1${{hex:20}}

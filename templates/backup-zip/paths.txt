@@ -1,0 +1,5 @@
+/backup.zip
+/site.zip
+/www.zip
+/public_html.zip
+/backup/backup.zip

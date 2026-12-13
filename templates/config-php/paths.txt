@@ -1,0 +1,4 @@
+/config.php
+/wp-config.php
+/configuration.php
+/config.inc.php

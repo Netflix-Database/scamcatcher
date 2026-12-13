@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+  <bean id="dataSource" class="com.zaxxer.hikari.HikariDataSource" destroy-method="close">
+    <property name="jdbcUrl" value="jdbc:mysql://{{db_host}}:3306/{{db_name}}?useSSL=false"/>
+    <property name="username" value="{{db_user}}"/>
+    <property name="password" value="{{db_password}}"/>
+    <property name="maximumPoolSize" value="20"/>
+  </bean>
+
+  <bean id="mailSender" class="org.springframework.mail.javamail.JavaMailSenderImpl">
+    <property name="host" value="{{mail_host}}"/>
+    <property name="port" value="587"/>
+    <property name="username" value="{{mail_user}}"/>
+    <property name="password" value="{{mail_password}}"/>
+    <property name="javaMailProperties">
+      <props>
+        <prop key="mail.smtp.auth">true</prop>
+        <prop key="mail.smtp.starttls.enable">true</prop>
+      </props>
+    </property>
+  </bean>
+</beans>

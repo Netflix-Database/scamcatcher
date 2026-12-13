@@ -1,0 +1,6 @@
+/database.sql
+/dump.sql
+/backup.sql
+/db.sql
+/mysql.sql
+/db_backup.sql

@@ -1,0 +1,5 @@
+/server.key
+/privkey.pem
+/private.key
+/key.pem
+/ssl/server.key

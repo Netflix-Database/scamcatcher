@@ -1,0 +1,9 @@
+/phpmyadmin/
+/phpmyadmin/index.php
+/pma/
+/pma/index.php
+/myadmin/
+/myadmin/index.php
+/phpmyadmin2/index.php
+/mysql/index.php
+/db/phpmyadmin/index.php

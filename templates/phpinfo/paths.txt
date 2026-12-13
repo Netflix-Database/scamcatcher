@@ -1,0 +1,3 @@
+/phpinfo.php
+/info.php
+/php_info.php

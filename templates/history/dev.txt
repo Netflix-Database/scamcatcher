@@ -1,0 +1,12 @@
+ls -la
+cd {{app}}-api
+npm ci
+export DATABASE_URL=postgres://{{db_user}}:{{db_password}}@{{db_host}}:5432/{{db_name}}
+npm run migrate
+psql "$DATABASE_URL" -c "select email from users limit 5"
+docker login ghcr.io -u deploy-bot -p {{github_token}}
+docker compose up -d --build
+curl -s --url 'smtp://{{mail_host}}:587' --ssl-reqd --mail-from {{mail_user}} --mail-rcpt ops@{{domain}} --user '{{mail_user}}:{{mail_password}}' -T /tmp/test.eml
+sshpass -p '{{deploy_password}}' ssh deploy@{{domain}}
+vim .env
+exit

@@ -1,0 +1,14 @@
+{
+  "env": "production",
+  "mongo": "mongodb://{{db_user}}:{{db_password}}@{{db_host}}:27017/{{db_name}}?authSource=admin",
+  "redis": "redis://:{{redis_password}}@redis.internal:6379",
+  "mailer": {
+    "transport": "smtp://{{mail_user}}:{{mail_password}}@{{mail_host}}:587",
+    "from": "{{mail_user}}"
+  },
+  "github": {
+    "token": "{{github_token}}",
+    "webhookSecret": "{{hex:20}}"
+  },
+  "sessionSecret": "{{hex:32}}"
+}

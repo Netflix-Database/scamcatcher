@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en-gb" dir="ltr">
+<head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><title>{{app}} - Administrator</title>
+<style>body{font-family:-apple-system,"Segoe UI",Roboto,sans-serif;background:#132f53;margin:0}.login{max-width:340px;margin:10vh auto;background:#fff;padding:28px;border-radius:.25rem}h2{font-size:1.2rem;margin-top:0}label{display:block;margin:.8rem 0 .3rem}input[type=text],input[type=password]{width:100%;padding:.5rem;box-sizing:border-box;border:1px solid #ced4da;border-radius:.25rem}.btn{margin-top:1.2rem;width:100%;padding:.6rem;background:#2a69b8;color:#fff;border:0;border-radius:.25rem}.err{background:#f8d7da;color:#721c24;padding:.6rem;border-radius:.25rem}</style>
+</head>
+<body class="admin com_login view-login">
+<main class="login">
+<h2>{{app}} Administrator Login</h2>
+{{login_error}}
+<form action="/administrator/index.php" method="post" id="form-login">
+<label for="mod-login-username">Username</label><input name="username" id="mod-login-username" type="text" required autocomplete="username">
+<label for="mod-login-password">Password</label><input name="passwd" id="mod-login-password" type="password" required autocomplete="current-password">
+<button type="submit" class="btn">Log in</button>
+<input type="hidden" name="option" value="com_login"><input type="hidden" name="task" value="login"><input type="hidden" name="return" value="aW5kZXgucGhw"><input type="hidden" name="{{hex:32}}" value="1">
+</form>
+</main>
+</body></html>

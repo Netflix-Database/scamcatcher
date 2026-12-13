@@ -1,0 +1,2 @@
+/wp-admin/setup-config.php
+/wordpress/wp-admin/setup-config.php

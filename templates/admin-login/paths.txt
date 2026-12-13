@@ -1,0 +1,8 @@
+/admin.php
+/admin/login.php
+/admin/index.php
+/administrator/
+/administrator/index.php
+/login.php
+/user/login.php
+/cpanel/login.php

@@ -1,0 +1,6 @@
+/wp-login.php
+/wordpress/wp-login.php
+/wp/wp-login.php
+/blog/wp-login.php
+/old/wp-login.php
+/new/wp-login.php

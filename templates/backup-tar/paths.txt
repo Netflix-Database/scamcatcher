@@ -1,0 +1,4 @@
+/backup.tar.gz
+/backup.tgz
+/site.tar.gz
+/www.tar.gz
